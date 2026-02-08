@@ -1,0 +1,153 @@
+.hero-hospital {
+  padding: 20px;
+  position: relative;
+  width: 100%;
+  height: 260px;
+  padding-top: 200px;
+  background-image: url(../img/bill.png);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.hero-hospital div {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to left, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 100%);
+}
+
+.hero-hospital h2 {
+  position: absolute;
+  font-size: 20px;
+  color: #213C76;
+  font-family: "游明朝体", "Yu Mincho", serif;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 5px 10px;
+  border-radius: 0 5px 5px 0;
+  border: 1px solid #213C76;
+  left: -1px;
+}
+
+/* なかみ */
+
+.hospital-main {
+  width: 100%;
+  background-color: #f3f5f9;
+  padding: 40px 24px;
+}
+
+.hospital-title {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 10px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.hospital-title div {
+  width: 8px;
+  height: 25px;
+  background-color: #213C76;
+}
+
+.main-contents {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(1, 1fr);
+  margin-bottom: 40px;
+}
+
+.contents-card {
+  width: 100%;
+  border: 1px solid #213C76;
+  background: linear-gradient(to right, #ffffff 0%, #ffffff 70%, #F2FFAF 100%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+  padding: 0px 10px;
+  color: #213C76;
+  transition: all 0.6s ease;
+  height: 62px;
+}
+
+.point-page {
+  border-bottom: 5px solid #77D9A8;
+}
+
+.this-page {
+  color: #77D9A8;
+  margin-left: 5px;
+}
+
+
+
+
+
+
+
+
+/*ーーーーーーーーーーーーーーーーーーーーーーーーーーーーー 
+
+レスポンシブ
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+@media (min-width: 645px) {
+  .hero-hospital h2 {
+    padding: 10px 20px;
+    bottom: 30px;
+  }
+
+  .main-contents {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 945px) {
+  .hospital-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 40px;
+  }
+
+  .hero-hospital {
+    padding: 40px;
+    height: 460px;
+  }
+
+  .hero-hospital h2 {
+    font-size: 24px;
+    padding: 15px 25px;
+  }
+
+  .main-contents {
+    gap: 20px 30px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contents-card {
+    font-size: 20px;
+    height: 80px;
+  }
+
+  .hospital-title {
+    font-size: 20px;
+  }
+
+  .contents-card:hover {
+    background: linear-gradient(to right, #ffffff 0%, #F2FFAF 50%, #defb4e 100%)
+  }
+
+  
+}

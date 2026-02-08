@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>病院改善</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- <link rel="stylesheet" href="assets/css/common.style.css"> -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+</head>
+
+
+<body>
+
+  <!-- ヘッダー -->
+  <header>
+    <div class="header-top">
+      <a href="index.html" class=""><img src="assets/img/log.png" class="header-log"></a>
+      <div class="header-top-contents">
+        <form class="search-box big-on" onsubmit="return false;">
+          <input type="text" placeholder="サイト内検索">
+          <button type="submit">検索</button>
+        </form>
+        <a href="" class="header-top-button big-on">
+          <img src="assets/img/map-pin.png">
+          <p>アクセス</p>
+        </a>
+        <a href="" class="header-top-button big-on">
+          <img src="assets/img/phone.png">
+          <p>お問い合わせ</p>
+        </a>
+        <button class="menu-toggle small-on big-off" aria-label="メニューを開く">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <div class="header-under big-on">
+      <a href="" class="header-under-contents">外来</a>
+      <a href="" class="header-under-contents">入院</a>
+      <a href="" class="header-under-contents">診療科</a>
+      <a href="hospital.html" class="header-under-contents">病院について</a>
+      <a href="" class="header-under-contents">採用情報</a>
+      <a href="" class="header-under-contents">医療関係者の方へ</a>
+    </div>
+
+    <!-- ハンバーガーメニュー -->
+    <nav class="mobile-menu">
+      <form class="search-box mobile-on" onsubmit="return false;">
+        <input type="text" placeholder="サイト内検索">
+        <button type="submit">検索</button>
+      </form>
+      <a href="" class="mobile-menu-contents">
+        <p>外来</p>
+        <img src="assets/img/arrow-b.png" class="image-arrow">
+      </a>
+      <a href="" class="mobile-menu-contents">
+        <p>入院</p>
+        <img src="assets/img/arrow-b.png" class="image-arrow">
+      </a>
+      <a href="" class="mobile-menu-contents">
+        <p>診療科</p>
+        <img src="assets/img/arrow-b.png" class="image-arrow">
+      </a>
+      <a href="hospital.html" class="mobile-menu-contents">
+        <p>病院について</p>
+        <img src="assets/img/arrow-b.png" class="image-arrow">
+      </a>
+      <a href="" class="mobile-menu-contents">
+        <p>採用情報</p>
+        <img src="assets/img/arrow-b.png" class="image-arrow">
+      </a>
+      <a href="" class="mobile-menu-contents border-no">
+        <p>医療関係者の方へ</p>
+        <img src="assets/img/arrow-b.png" class="image-arrow">
+      </a>
+
+      <div class="mobile-menu-flex">
+        <a href="" class="header-top-contents">
+          <img src="assets/img/map-pin.png">
+          <p>アクセス</p>
+        </a>
+        <a href="" class="header-top-contents">
+          <img src="assets/img/phone.png">
+          <p>お問い合わせ</p>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ヒーローイメージ -->
+  <section class="hero">
+    <div class="hero-slider">
+      <div class="slide slide1"></div>
+      <div class="slide slide2"></div>
+      <div class="slide slide3"></div>
+    </div>
+
+    <div class="hero-contents medium-on">
+      <div class="hero-contents-section">
+        <p class="hero-contents-title">診察時間</p>
+        <div>
+          <p>9時00分〜12時00分<br>
+            13時00分〜18時00分</p>
+          <p>
+            休診日　日曜・祝日
+          </p>
+        </div>
+      </div>
+      <div class="hero-contents-section">
+        <p class="hero-contents-title">代表電話</p>
+        <div>
+          <p>0000-XXX-00XX</p>
+        </div>
+      </div>
+    </div>
+
+    <h1 class="hero-text">健康への道のりを、共に</h1>
+  </section>
+
+  <section class="hero-mobil">
+    <div class="hero-contents small-on">
+      <div class="hero-contents-section">
+        <p class="hero-contents-title">診察時間</p>
+        <div>
+          <p>9時00分〜12時00分<br>
+            13時00分〜18時00分</p>
+          <p>
+            休診日　日曜・祝日
+          </p>
+        </div>
+      </div>
+      <div class="hero-contents-section">
+        <p class="hero-contents-title">代表電話</p>
+        <div>
+          <p>0000-XXX-00XX</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- メイン１ -->
+    <div class="main-top">
+      <div class="main-top-big max-1300px">
+        <a href="" class="card-1 card-1-img1">
+          <div>
+            <p><span class="underline">外来</span>を受診される方へ</p>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </div>
+        </a>
+        <a href="" class="card-1 card-1-img2">
+          <div>
+            <p><span class="underline">入院</span>される方へ</p>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </div>
+        </a>
+        <a href="" class="card-1 card-1-img3">
+          <div>
+            <p><span class="underline">医療関係者</span>の方へ</p>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </div>
+        </a>
+      </div>
+      <div class="main-top-big max-1300px">
+        <a href="" class="card-2">
+          <div>
+            <img src="assets/img/bag.png" class="card-2-img">
+            <p>診療科のご案内</p>
+          </div>
+          <img src="assets/img/arrow-b.png" class="image-arrow">
+        </a>
+        <a href="" class="card-2">
+          <div>
+            <img src="assets/img/bill-icon.png">
+            <p>病院について</p>
+          </div>
+          <img src="assets/img/arrow-b.png" class="image-arrow">
+        </a>
+        <a href="" class="card-2">
+          <div>
+            <img src="assets/img/doctor-icon.png">
+            <p>採用情報</p>
+          </div>
+          <img src="assets/img/arrow-b.png" class="image-arrow">
+        </a>
+      </div>
+    </div>
+
+
+    <!-- メイン２ーお知らせ -->
+    <div class="news">
+      <div class="max-1300px">
+        <div class="news-top">
+          <div class="news-top-left">
+            <h2>お知らせ</h2>
+            <div class="news-tabs medium-on">
+              <button class="button-news active" data-target="all">すべて</button>
+              <button class="button-news" data-target="featured">注目</button>
+            </div>
+          </div>
+          <a href="" class="button-b">すべて見る</a>
+        </div>
+        <div class="small-on news-tab-small">
+          <button class="button-news active" data-target="all">すべて</button>
+          <button class="button-news" data-target="featured">注目</button>
+        </div>
+        <div>
+          <a href="" class="news-contents featured all">
+            <div class="news-contents-text">
+              <div class="news-contents-text-left">
+                <p>2025.8.19</p>
+                <div class="big-off news-point">注目</div>
+              </div>
+              <div class="news-contents-text-right">
+                <p>〇〇が開始しました！〇〇〇〇にお悩みの方はご相談ください</p>
+                <div class="big-on news-point">注目</div>
+              </div>
+            </div>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </a>
+          <a href="" class="news-contents all">
+            <div class="news-contents-text">
+              <div class="news-contents-text-left">
+                <p>2025.8.18</p>
+                <!-- <div class="big-off news-point">注目</div> -->
+              </div>
+              <div class="news-contents-text-right">
+                <p>9月からの診療について</p>
+                <!-- <div class="big-on news-point">注目</div> -->
+              </div>
+            </div>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </a>
+          <a href="" class="news-contents featured all">
+            <div class="news-contents-text">
+              <div class="news-contents-text-left">
+                <p>2025.8.18</p>
+                <div class="big-off news-point">注目</div>
+              </div>
+              <div class="news-contents-text-right">
+                <p>〇〇医師の退職につきまして</p>
+                <div class="big-on news-point">注目</div>
+              </div>
+            </div>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </a>
+          <a href="" class="news-contents all">
+            <div class="news-contents-text">
+              <div class="news-contents-text-left">
+                <p>2025.8.17</p>
+                <!-- <div class="big-off news-point">注目</div> -->
+              </div>
+              <div class="news-contents-text-right">
+                <p>〇〇相談室が閉鎖いたしました。</p>
+                <!-- <div class="big-on news-point">注目</div> -->
+              </div>
+            </div>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </a>
+          <a href="" class="news-contents all">
+            <div class="news-contents-text">
+              <div class="news-contents-text-left">
+                <p>2025.8.17</p>
+                <!-- <div class="big-off news-point">注目</div> -->
+              </div>
+              <div class="news-contents-text-right">
+                <p>【毎月開催】9月の勉強会へのご参加について</p>
+                <!-- <div class="big-on news-point">注目</div> -->
+              </div>
+            </div>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </a>
+          <a href="" class="news-contents featured all">
+            <div class="news-contents-text">
+              <div class="news-contents-text-left">
+                <p>2025.8.16</p>
+                <div class="big-off news-point">注目</div>
+              </div>
+              <div class="news-contents-text-right">
+                <p>栄養管理師による食事のポイント</p>
+                <div class="big-on news-point">注目</div>
+              </div>
+            </div>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </a>
+          <a href="" class="news-contents featured dummy-featured">
+            <div class="news-contents-text">
+              <div class="news-contents-text-left">
+                <p>2025.8.15</p>
+                <div class="big-off news-point">注目</div>
+              </div>
+              <div class="news-contents-text-right">
+                <p>〇〇看護専門学校の実習について</p>
+                <div class="big-on news-point">注目</div>
+              </div>
+            </div>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </a>
+          <a href="" class="news-contents featured dummy-featured">
+            <div class="news-contents-text">
+              <div class="news-contents-text-left">
+                <p>2025.8.13</p>
+                <div class="big-off news-point">注目</div>
+              </div>
+              <div class="news-contents-text-right">
+                <p>３階にコンビニが新設されました！</p>
+                <div class="big-on news-point">注目</div>
+              </div>
+            </div>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </a>
+          <a href="" class="news-contents featured dummy-featured">
+            <div class="news-contents-text">
+              <div class="news-contents-text-left">
+                <p>2025.8.13</p>
+                <div class="big-off news-point">注目</div>
+              </div>
+              <div class="news-contents-text-right">
+                <p>〇〇医師の退職につきまして</p>
+                <div class="big-on news-point">注目</div>
+              </div>
+            </div>
+            <img src="assets/img/arrow-b.png" class="image-arrow">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- メイン3 ピックアップ情報 -->
+    <div class="pick-up">
+      <div class="max-1300px">
+        <h2 class="h2-margin">ピックアップ情報</h2>
+        <div class="container">
+          <a href="" class="card-3 card-3-1">
+            <div>
+              <p>看護部について</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-3 card-3-2">
+            <div>
+              <p>消化器内科のご案内</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-3 card-3-3">
+            <div>
+              <p>訪問介護のご案内</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-3 card-3-4">
+            <div>
+              <p>感染症対策について</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-3 card-3-5">
+            <div>
+              <p>院内ではマスク着用</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- メイン4 質問コーナー -->
+    <div class="news">
+      <div class="max-1300px">
+        <div class="question-top">
+          <h2>よくあるご質問</h2>
+          <a href="" class="button-b">すべて見る</a>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <div>
+              <span class="accordion-q">Q</span>
+              <p>予約は何ですればいいですか？</p>
+            </div>
+            <img class="icon-down" src="assets/img/arrow-2.png">
+            <img class="icon-up" src="assets/img/arrow-3.png">
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-child">
+              <div>
+                <span class="accordion-q">A</span>
+                <p>初心のお客様は代表番号（000-XXX-00XX）までお電話ください</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <div>
+              <span class="accordion-q">Q</span>
+              <p>駐車場はありますか？場所はどこですか？</p>
+            </div>
+            <img class="icon-down" src="assets/img/arrow-2.png">
+            <img class="icon-up" src="assets/img/arrow-3.png">
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-child">
+              <div>
+                <span class="accordion-q">A</span>
+                <p>はい、ございます。詳しくはマップをご覧ください。</p>
+              </div>
+              <a href="" class="accordion-jump medium-on">詳しくはこちら</a>
+            </div>
+            <a href="" class="accordion-jump small-on">詳しくはこちら</a>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <div>
+              <span class="accordion-q">Q</span>
+              <p>お見舞いは事前に連絡が必要ですか？</p>
+            </div>
+            <img class="icon-down" src="assets/img/arrow-2.png">
+            <img class="icon-up" src="assets/img/arrow-3.png">
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-child">
+              <div>
+                <span class="accordion-q">A</span>
+                <p>必要ありません。受付にお越しください。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <div>
+              <span class="accordion-q">Q</span>
+              <p>会計にカードは使用できますか？</p>
+            </div>
+            <img class="icon-down" src="assets/img/arrow-2.png">
+            <img class="icon-up" src="assets/img/arrow-3.png">
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-child">
+              <div>
+                <span class="accordion-q">A</span>
+                <p>はい、可能です。他にも様々な支払い方法があります</p>
+              </div>
+              <a href="" class="accordion-jump medium-on">詳しくはこちら</a>
+            </div>
+            <a href="" class="accordion-jump small-on">詳しくはこちら</a>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <div>
+              <span class="accordion-q">Q</span>
+              <p>病院の正面入り口はどこですか？</p>
+            </div>
+            <img class="icon-down" src="assets/img/arrow-2.png">
+            <img class="icon-up" src="assets/img/arrow-3.png">
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-child">
+              <div>
+                <span class="accordion-q">A</span>
+                <p>正面入り口は北口となりますが、南口や東口にも受付がございます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- メイン5 病院コラム -->
+    <div class="pick-up">
+      <div class="max-1300px">
+        <h2 class="h2-margin">病院コラム</h2>
+        <div class="container-2">
+          <a href="" class="card-4 card-4-1">
+            <div>
+              <p>外来担当医師一覧</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-4 card-4-2">
+            <div>
+              <p>休診・代診案内</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-4 card-4-3">
+            <div>
+              <p>お見舞いメール</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-4 card-4-4">
+            <div>
+              <p>オンライン面会</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-4 card-4-5">
+            <div>
+              <p>病院の食事</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-4 card-4-6">
+            <div>
+              <p>検診インターネット予約</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-4 card-4-7">
+            <div>
+              <p>相談したい</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-4 card-4-8">
+            <div>
+              <p>メディア掲載実績</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+          <a href="" class="card-4 card-4-9">
+            <div>
+              <p>カルテ開示について</p>
+              <img src="assets/img/arrow-b.png" class="image-arrow medium-on">
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- フッター -->
+  <footer>
+    <div class="footer-first">
+      <img src="assets/img/log.png" class="h-log">
+      <p>〒000ーXXXX 〇〇県〇〇市1−1−1<br>
+        0000-XXX-00XX（代表番号）</p>
+    </div>
+    <div class="footer-2nd">
+      <a href="">アクセス</a>
+      <a href="">お問い合わせ</a>
+      <a href="">プライバシーポリシー</a>
+    </div>
+  </footer>
+
+
+  <a href="#" class="back-to-top">
+    <img src="assets/img/top.png">
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+
+</html>
